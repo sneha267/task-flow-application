@@ -23,7 +23,7 @@ const Navbar = () => {
             </div>
             {/* <div className="flex-1 min-w-0"> */}
             <ul className="hidden md:flex flex-wrap justify-center space-x-1 sm:gap-3 md:gap-5 text-4xl items-center max-w-2xl cursor-pointer">
-              <li className="text-9xl sm:text-sm px-10 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+              <li className="text-3xl sm:text-sm px-10 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
                 <Link className="lg:px-2 text-lg" to="/">
                   Home
                 </Link>
