@@ -21,7 +21,7 @@ const Faqs1 = () => {
       { question: "Can I change or cancel my plan anytime?", answer: "Of course. You can change plans or cancel your paid subscription at any time from your workspace settings." },
     ];
   return (
-    <div className="bg-white mb-4 transition-all delay-150 duration-300 ease-in-out text-black max-w-full px-4 mt-2 mx-auto">
+    <div id="faqs" className="bg-white mb-4 transition-all delay-150 duration-300 ease-in-out text-black max-w-full px-4 mt-2 mx-auto">
       <h1 className="text-4xl mb-2 text-center border-l-4 border-yellow-400 px-4 mt-2 font-extrabold ">
         FAQs
       </h1>

@@ -1,35 +1,84 @@
-// import {Link} from "react-router-dom"
-
+import {useState} from "react"
+import { DiagramSankey, Menu } from "lucide-react";
+import { Link } from "react-router-dom";
 const Navbar = () => {
+  const [isOpen, setIsOpen]=useState(false);
+  const toggleMenu=()=>{
+    setIsOpen(!isOpen);
+  }
   return (
     <>
-      <nav className="sticky to-0 z-50 bg-gray-950/90 backdrop-blur-md shadow-2xl shadow-black/50 border-b border-indigo-900/50">
-        <div className="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div to="/" className="flex justify-between items-center text-white">
-            <div className="flex-1 min-w-0">
-              <div className="flex text-2xl sm:text-3xl md:text-4xl font-extrabold">
-                <span className="flex text-indigo-800 ">task</span>
-                Flow
+      <nav className="sticky top-0 z-50 bg-gray-950/90 backdrop-blur-md shadow-2xl shadow-black/50 border-b border-indigo-900/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4 lg:py-4">
+          <div
+            to="/"
+            className="cursor-pointer flex justify-between items-center text-white"
+          >
+            <div className=" min-w-0">
+              <div className="flex text-2xl  sm:text-3xl md:text-4xl font-extrabold">
+                <span className="flex text-indigo-800 text-center place-items-start items-center">
+                  <DiagramSankey size={50} />
+                </span>
               </div>
-              <p className="text-xs sm:text-sm ">
-                Smart Project Management Platform
-              </p>
             </div>
-            <ul className="flex flex-wrap justify-end gap-2 sm:gap-3 md:gap-5 font-md items-center max-w-lg cursor-pointer">
-              <li className="text-xs sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <a href="#features"> Home</a>
+            {/* <div className="flex-1 min-w-0"> */}
+            <ul className="hidden md:flex flex-wrap justify-center space-x-1 sm:gap-3 md:gap-5 text-4xl items-center max-w-2xl cursor-pointer">
+              <li className="text-9xl sm:text-sm px-10 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link className="lg:px-2 text-lg" to="/">
+                  Home
+                </Link>
               </li>
-              <li className="text-xs sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <a href="#features">Features</a>
+              <li className="text-sm sm:text-sm px-4 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link className="lg:px-2 text-lg" to="/#features">
+                  Features
+                </Link>
               </li>
-              <li className="text-xs sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <a href="#pricing">Pricing</a>
+              <li className="text-sm sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link className="lg:px-2 text-lg" to="/#pricing">
+                  Pricing
+                </Link>
               </li>
-              <li className="text-xs sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <a href="#howitworks">How it works</a>
+              <li className="text-sm sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link className="lg:px-2 text-lg" to="/#how-it-works">
+                  How it works
+                </Link>
               </li>
             </ul>
+            {/* </div> */}
+            <div className="flex min-w-0">
+              <button className="shadow-lg shadow-indigo-100 hover:scale-105 sm:hover:scale-110 cursor-pointer rounded bg-white text-black p-1 sm:p-2 sm:mb-2 ml-4 text-sm sm:text-base ">
+                Get Started <span className="text-2xl">↗</span>
+              </button>
+            </div>
+            <button
+              onClick={toggleMenu}
+              aria-label="Toggle navigation"
+              aria-expanded={isOpen}
+              className="md:hidden text-3xl z-[60] relative focus:outline-none"
+            >
+              {isOpen ? "X" : <Menu />}
+            </button>
           </div>
+          {isOpen && (
+            <ul
+              className="fixed top-0 right-0 h-screen w-64 bg-gray-950 
+                   z-50 flex flex-col gap-6 p-6 pt-20 
+                   shadow-2xl shadow-black/50 md:hidden text-white text-center"
+            >
+              <li className="mt-4 text-xl sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link to="/#features"> Home</Link>
+              </li>
+              <li className="mt-4 text-xl sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link to="/#features">Features</Link>
+              </li>
+              <li className="mt-4 text-xl sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none sm:outline-indigo-900 rounded-full sm:hover:bg-indigo-800 sm:hover:scale-105 sm:hover:scale-110 transition-all">
+                <Link to="/#pricing">Pricing</Link>
+              </li>
+              <li className="mt-4 text-xl sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none xs:outline-indigo-900 sm:hover:bg-indigo-800 sm:outline-indigo-900 rounded-full hover:bg-indigo-800 transition-all xs:hover:scale-110 transition-all">
+                <Link to="/#how-it-works">How it works</Link>
+              </li>
+            </ul>
+          )}
         </div>
       </nav>
     </>

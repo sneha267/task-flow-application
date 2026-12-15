@@ -2,7 +2,10 @@
 
 const Features = () => {
   return (
-    <div className="bg-white mt-10 mb-10 transition-all delay-150 duration-300 ease-in-out text-black max-w-full px-4 mt-2 mx-auto">
+    <div
+      id="features"
+      className="bg-white mt-10 mb-10 transition-all delay-150 duration-300 ease-in-out text-black max-w-full px-4 mt-2 mx-auto"
+    >
       <h1 className="text-4xl mb-2 text-center border-l-4 border-yellow-400 px-4 mt-2 font-extrabold ">
         Features
       </h1>
@@ -27,13 +30,13 @@ const Features = () => {
             Turn big goals into clear and managable work. Set priorities,
             owners, and timelines everyone understands.
           </p>
-          <a
-            className="rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
+          <button
+            className="cursor-pointer hover:scale-105 sm:hover:scale-110 rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
             shadow-lg shadow-black hover:shadow-none outline-black  hover:bg-black hover:text-white hover:scale-105 sm:hover:scale-110 transition-all"
             href="how-it-works"
           >
             Explore Planning
-          </a>
+          </button>
         </div>
 
         <div className="mt-6 place-items-end text-right animate-appear animation-delay-600">
@@ -46,13 +49,13 @@ const Features = () => {
             Keep convertions, files, and decisions connected to the work - not
             buried in another app
           </p>
-          <a
-            className="rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
+          <button
+            className="cursor-pointer hover:scale-105 sm:hover:scale-110 rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
             shadow-lg shadow-black hover:shadow-none outline-black  hover:bg-black hover:text-white hover:scale-105 sm:hover:scale-110 transition-all"
             href="how-it-works"
           >
             Explore Collaborations
-          </a>
+          </button>
         </div>
         <div className="text-left mt-6 animate-appear animation-delay-900">
           <div className="flex">
@@ -64,13 +67,13 @@ const Features = () => {
             See whats due, whats block and whats need attention with a shared
             view of every timeline.
           </p>
-          <a
-            className=" rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
+          <button
+            className="cursor-pointer hover:scale-105 sm:hover:scale-110 rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
             shadow-lg shadow-black hover:shadow-none outline-black  hover:bg-black hover:text-white hover:scale-105 sm:hover:scale-110 transition-all "
             href="how-it-works"
           >
             Explore timelines
-          </a>
+          </button>
         </div>
         <div className="mt-6 place-items-end text-right animate-appear animation-delay-1200">
           <div className="flex  items-end">
@@ -82,13 +85,13 @@ const Features = () => {
             Spot Patterns and track progress with simple reports which help your
             team make confident decision.
           </p>
-          <a
-            className=" rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
+          <button
+            className="cursor-pointer hover:scale-105 sm:hover:scale-110 rounded-full text-white bg-indigo-800 px-6 py-2 mt-2
             shadow-lg shadow-black hover:shadow-none outline-black  hover:bg-black hover:text-white hover:scale-105 sm:hover:scale-110 transition-all"
             href="how-it-works"
           >
             Explore insights
-          </a>
+          </button>
         </div>
       </div>
     </div>

@@ -2,13 +2,13 @@
 
 const HowItWorks = () => {
   return (
-    <div className="bg-[#f3f6ef] py-6 sm:py-8 lg:py-10 mt-10 mb-4 transition-all delay-150 duration-300 ease-in-out text-black w-full px-3 sm:px-6 lg:px-8 mt-2 mx-auto">
+    <div id="how-it-works" className="bg-[#f3f6ef] py-6 sm:py-8 lg:py-10 mt-10 mb-4 transition-all delay-150 duration-300 ease-in-out text-black w-full px-3 sm:px-6 lg:px-8 mt-2 mx-auto">
       <h1 className="text-2xl sm:text-3xl lg:text-4xl mb-2 text-center border-l-4 border-yellow-400 px-4 mt-2 font-extrabold ">
         How it works?
       </h1>
       <div className="flex flex-col lg:flex-row max-w-6xl mt-4 mx-auto gap-6 lg:gap-10">
-        <div className="flex-1 mt-4 w-full">
-          <p>GET Up and keep running</p>
+        <div className="flex-1 mt-4 w-full lg:text-start text-center">
+          <p className="lg:text-start text-center">GET Up and keep running</p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl mt-4">
             From "what if"
             <br /> to <span className="text-indigo-800"> what's next? </span>
@@ -17,7 +17,7 @@ const HowItWorks = () => {
             Getting organized shouldn't become another project. Start small,
             invite your team, and build momentum together.
           </p>
-          <button className="rounded bg-black text-white p-3 sm:p-4 mt-6 sm:mt-8 text-sm sm:text-base">
+          <button className="shadow-lg shadow-black hover:scale-105 sm:hover:scale-110 rounded bg-black text-white p-3 sm:p-4 mt-6 sm:mt-8 text-sm sm:text-base">
             Create your workspace <span className="text-2xl">↗</span>
           </button>
         </div>
@@ -37,7 +37,9 @@ const HowItWorks = () => {
                   working on.
                 </p>
               </div>
-              <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons lavender">▦ </span>
+              <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons lavender">
+                ▦{" "}
+              </span>
             </div>
             <div className="flex-1">
               <div className="flex border-b px-2 sm:px-4 py-4 sm:py-6">
@@ -53,7 +55,9 @@ const HowItWorks = () => {
                     matters most.
                   </p>
                 </div>
-                <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons peach">⌘</span>
+                <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons peach">
+                  ⌘
+                </span>
               </div>
             </div>
             <div className="flex-1">
@@ -70,7 +74,9 @@ const HowItWorks = () => {
                     along the way.
                   </p>
                 </div>
-                <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons blue">↗</span>
+                <span className="ml-1 sm:ml-2 text-xl sm:text-2xl lg:text-3xl  icons blue">
+                  ↗
+                </span>
               </div>
             </div>
           </div>
