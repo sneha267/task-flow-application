@@ -29,17 +29,17 @@ const Navbar = () => {
                 </Link>
               </li>
               <li className="text-sm sm:text-sm px-4 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <Link className="lg:px-2 text-lg" to="/#features">
+                <Link className="lg:px-2 text-sm" to="/#features">
                   Features
                 </Link>
               </li>
               <li className="text-sm sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <Link className="lg:px-2 text-lg" to="/#pricing">
+                <Link className="lg:px-2 text-sm" to="/#pricing">
                   Pricing
                 </Link>
               </li>
               <li className="text-sm sm:text-sm px-2 sm:px-3 py-1 sm:py-2 shadow-lg shadow-indigo-500/50 hover:shadow-none outline-indigo-900 rounded-full hover:bg-indigo-800 hover:scale-105 sm:hover:scale-110 transition-all">
-                <Link className="lg:px-2 text-lg" to="/#how-it-works">
+                <Link className="lg:px-2 text-sm" to="/#how-it-works">
                   How it works
                 </Link>
               </li>
